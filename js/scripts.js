@@ -22,6 +22,7 @@ papers.forEach(p => {
       <a href='${p.link}' target='_blank'><strong>${p.title}</strong></a>
       <p>${p.authors}</p>
       <p>${p.venue}, ${p.year}</p>
+      ${p.demo ? `<p><a href='${p.demo}' target='_blank'>Demo</a></p>` : ''}
     </div>
   `;
   papersList.appendChild(li);

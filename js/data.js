@@ -57,6 +57,7 @@ export const papers = [
     venue: "Computers & Graphics 104, 162-172",
     year: "2022",
     link: "https://www.sciencedirect.com/science/article/abs/pii/S0097849322000073",
+    demo: "x-weather/#/stat",
     img: "images/papers/xweather.png"
     },
 ];
